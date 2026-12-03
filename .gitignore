@@ -1,0 +1,27 @@
+# Secrets — never commit API keys
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+pexels-key*
+*-key.txt
+
+# Node / test artifacts
+node_modules/
+coverage/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Packaged extension builds
+*.zip
+*.crx
+dist/
+
+# Local video clips (large files, not for git)
+videos/

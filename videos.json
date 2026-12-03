@@ -1,0 +1,152 @@
+[
+  {
+    "file": "videos/307130_medium.mp4",
+    "place": "Iceland",
+    "timeOfDay": "day",
+    "note": "Green volcanic highlands with a glacier. Place confirmed by the user."
+  },
+  {
+    "file": "videos/363550_medium.mp4",
+    "place": null,
+    "timeOfDay": "day",
+    "note": "Turquoise river gorge with a boat. Place not identified; not one of the six places."
+  },
+  {
+    "file": "videos/368458_medium.mp4",
+    "place": null,
+    "timeOfDay": "night",
+    "note": "Starry sky over cloud-filled mountains. Place not identified."
+  },
+  {
+    "file": "videos/384550_medium.mp4",
+    "place": null,
+    "timeOfDay": "day",
+    "note": "Yellow wildflowers in daylight. Place not identified."
+  },
+  {
+    "file": "videos/386675_medium.mp4",
+    "place": null,
+    "timeOfDay": "day",
+    "note": "Misty forest on a mountain road. Place not identified; could be the Alps or Dolomites."
+  },
+  {
+    "file": "videos/388064_medium.mp4",
+    "place": null,
+    "timeOfDay": null,
+    "note": "Pebble beach at low golden light. Place not identified; dawn or dusk not determined."
+  },
+  {
+    "file": "videos/mixkit_4038_720.mp4",
+    "place": "Lofoten, Norway",
+    "timeOfDay": "night",
+    "note": "Mixkit 4038: northern lights over a lake and hills. Place chosen from the suggestion; Iceland was the other option."
+  },
+  {
+    "file": "videos/mixkit_4998_720.mp4",
+    "place": "Banff, Canada",
+    "timeOfDay": "dusk",
+    "note": "Mixkit 4998: large lake at sunset from the air. Place from the suggestion."
+  },
+  {
+    "file": "videos/mixkit_51689_720.mp4",
+    "place": "Patagonia",
+    "timeOfDay": "day",
+    "note": "Mixkit 51689: rocky snowy mountain from the air. Place chosen from the suggestion; Dolomites was the other option."
+  },
+  {
+    "file": "videos/mixkit_100176_720.mp4",
+    "place": "Iceland",
+    "timeOfDay": "day",
+    "note": "Mixkit 100176: waterfall over a cliff. Place from the suggestion."
+  },
+  {
+    "file": "videos/mixkit_4075_720.mp4",
+    "place": "Countryside meadow",
+    "timeOfDay": null,
+    "note": "Mixkit 4075. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_100415_720.mp4",
+    "place": "Lush green mountains under cloudy skies",
+    "timeOfDay": null,
+    "note": "Mixkit 100415. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_2213_720.mp4",
+    "place": "Waterfall in a forest",
+    "timeOfDay": null,
+    "note": "Mixkit 2213. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_51492_720.mp4",
+    "place": "Sunrise on a beach",
+    "timeOfDay": "dawn",
+    "note": "Mixkit 51492. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_41575_720.mp4",
+    "place": "Nature road at dusk",
+    "timeOfDay": "dusk",
+    "note": "Mixkit 41575. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_44496_720.mp4",
+    "place": "Sunset on a peaceful beach",
+    "timeOfDay": "dusk",
+    "note": "Mixkit 44496. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_572_720.mp4",
+    "place": "Waterfall landscape",
+    "timeOfDay": null,
+    "note": "Mixkit 572. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_100174_720.mp4",
+    "place": "Waterfall between green hills",
+    "timeOfDay": null,
+    "note": "Mixkit 100174. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_5040_720.mp4",
+    "place": "Huge trees in a green forest",
+    "timeOfDay": null,
+    "note": "Mixkit 5040. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_529_720.mp4",
+    "place": "Forest stream in sunlight",
+    "timeOfDay": null,
+    "note": "Mixkit 529. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_28342_720.mp4",
+    "place": "Mist-covered forest",
+    "timeOfDay": null,
+    "note": "Mixkit 28342. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_5030_720.mp4",
+    "place": "Lake in dry grassland",
+    "timeOfDay": null,
+    "note": "Mixkit 5030. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_51502_720.mp4",
+    "place": "Rocky coast",
+    "timeOfDay": null,
+    "note": "Mixkit 51502. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_41545_720.mp4",
+    "place": "Tree-covered mountains",
+    "timeOfDay": null,
+    "note": "Mixkit 41545. Label is a description, not a confirmed location."
+  },
+  {
+    "file": "videos/mixkit_100416_720.mp4",
+    "place": "Green mountains and valley under cloudy sky",
+    "timeOfDay": null,
+    "note": "Mixkit 100416. Label is a description, not a confirmed location."
+  }
+]
